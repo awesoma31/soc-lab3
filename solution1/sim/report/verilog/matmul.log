@@ -1,0 +1,177 @@
+INFO: [COSIM-47] Using XSIM for RTL simulation.
+INFO: [COSIM-14] Instrumenting C test bench ...
+   Build using "C:/Xilinx/Vivado/2019.1/msys64/mingw64/bin/g++"
+   Compiling apatb_matmul.cpp
+   Compiling (apcc) matmul_tb.c_pre.c.tb.c
+INFO: [HLS 200-10] Running 'C:/Xilinx/Vivado/2019.1/bin/unwrapped/win64.o/apcc.exe'
+INFO: [HLS 200-10] For user 'gwert' on host 'awesoma-win' (Windows NT_amd64 version 6.2) on Thu Nov 26 11:44:23 +0300 2026
+INFO: [HLS 200-10] In directory 'C:/Users/gwert/ITMO_Labs/soc/lab3/solution1/sim/wrapc'
+clang: warning: argument unused during compilation: '-fno-builtin-isinf'
+clang: warning: argument unused during compilation: '-fno-builtin-isnan'
+INFO: [APCC 202-3] Tmp directory is apcc_db
+INFO: [APCC 202-1] APCC is done.
+   Compiling (apcc) matmul.c_pre.c.tb.c
+INFO: [HLS 200-10] Running 'C:/Xilinx/Vivado/2019.1/bin/unwrapped/win64.o/apcc.exe'
+INFO: [HLS 200-10] For user 'gwert' on host 'awesoma-win' (Windows NT_amd64 version 6.2) on Thu Nov 26 11:44:27 +0300 2026
+INFO: [HLS 200-10] In directory 'C:/Users/gwert/ITMO_Labs/soc/lab3/solution1/sim/wrapc'
+clang: warning: argument unused during compilation: '-fno-builtin-isinf'
+clang: warning: argument unused during compilation: '-fno-builtin-isnan'
+INFO: [APCC 202-3] Tmp directory is apcc_db
+INFO: [APCC 202-1] APCC is done.
+   Generating cosim.tv.exe
+INFO: [COSIM-302] Starting C TB testing ... 
+INFO: [COSIM-333] Generating C post check test bench ...
+INFO: [COSIM-12] Generating RTL test bench ...
+INFO: [COSIM-1] *** C/RTL co-simulation file generation completed. ***
+INFO: [COSIM-323] Starting verilog simulation. 
+INFO: [COSIM-15] Starting XSIM ...
+INFO: [COSIM-316] Starting C post checking ...
+TEST 1 (lab 1 matrices): PASS, C[0][0] = 196, C[9][9] = 306
+TEST 2 (all zeros): PASS, C[0][0] = 0, C[9][9] = 0
+TEST 3 (all 255 (maximum)): PASS, C[0][0] = 650505, C[9][9] = 650505
+TEST 4 (random 1): PASS, C[0][0] = 156292, C[9][9] = 181576
+TEST 5 (random 2): PASS, C[0][0] = 168644, C[9][9] = 103994
+TEST 6 (random 3): PASS, C[0][0] = 96540, C[9][9] = 133767
+RESULT: PASS (0 mismatches)
+
+C:\Users\gwert\ITMO_Labs\soc\lab3\solution1\sim\verilog>set PATH= 
+
+C:\Users\gwert\ITMO_Labs\soc\lab3\solution1\sim\verilog>call C:/Xilinx/Vivado/2019.1/bin/xelab xil_defaultlib.apatb_matmul_top glbl -prj matmul.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm --initfile "C:/Xilinx/Vivado/2019.1/data/xsim/ip/xsim_ip.ini" --lib "ieee_proposed=./ieee_proposed" -s matmul -debug wave 
+INFO: [XSIM 43-3496] Using init file passed via -initfile option "C:/Xilinx/Vivado/2019.1/data/xsim/ip/xsim_ip.ini".
+Vivado Simulator 2019.1
+Copyright 1986-1999, 2001-2019 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2019.1/bin/unwrapped/win64.o/xelab.exe xil_defaultlib.apatb_matmul_top glbl -prj matmul.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm --initfile C:/Xilinx/Vivado/2019.1/data/xsim/ip/xsim_ip.ini --lib ieee_proposed=./ieee_proposed -s matmul -debug wave 
+Multi-threading is on. Using 14 slave threads.
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution1/sim/verilog/glbl.v" into library work
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution1/sim/verilog/AESL_automem_A.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_A
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution1/sim/verilog/AESL_automem_B.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_B
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution1/sim/verilog/AESL_automem_C.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_C
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution1/sim/verilog/matmul.autotb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module apatb_matmul_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution1/sim/verilog/matmul.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module matmul
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution1/sim/verilog/matmul_mac_muladdbkb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module matmul_mac_muladdbkb_DSP48_0
+INFO: [VRFC 10-311] analyzing module matmul_mac_muladdbkb
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.matmul_mac_muladdbkb_DSP48_0
+Compiling module xil_defaultlib.matmul_mac_muladdbkb(ID=1,NUM_ST...
+Compiling module xil_defaultlib.matmul
+Compiling module xil_defaultlib.AESL_automem_A
+Compiling module xil_defaultlib.AESL_automem_B
+Compiling module xil_defaultlib.AESL_automem_C
+Compiling module xil_defaultlib.apatb_matmul_top
+Compiling module work.glbl
+Built simulation snapshot matmul
+
+****** Webtalk v2019.1 (64-bit)
+  **** SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+  **** IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+source C:/Users/gwert/ITMO_Labs/soc/lab3/solution1/sim/verilog/xsim.dir/matmul/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Thu Nov 26 11:44:36 2026...
+
+****** xsim v2019.1 (64-bit)
+  **** SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+  **** IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/matmul/xsim_script.tcl
+# xsim {matmul} -autoloadwcfg -tclbatch {matmul.tcl}
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+source matmul.tcl
+## log_wave -r /
+WARNING: [Simtcl 6-197] One or more HDL objects could not be logged because of object type or size limitations.  To see details please rerun the command with -verbose (-v).
+## set designtopgroup [add_wave_group "Design Top Signals"]
+## set coutputgroup [add_wave_group "C Outputs" -into $designtopgroup]
+## set C_group [add_wave_group C(memory) -into $coutputgroup]
+## add_wave /apatb_matmul_top/AESL_inst_matmul/C_d0 -into $C_group -radix hex
+## add_wave /apatb_matmul_top/AESL_inst_matmul/C_we0 -into $C_group -color #ffff00 -radix hex
+## add_wave /apatb_matmul_top/AESL_inst_matmul/C_ce0 -into $C_group -color #ffff00 -radix hex
+## add_wave /apatb_matmul_top/AESL_inst_matmul/C_address0 -into $C_group -radix hex
+## set cinputgroup [add_wave_group "C Inputs" -into $designtopgroup]
+## set B_group [add_wave_group B(memory) -into $cinputgroup]
+## add_wave /apatb_matmul_top/AESL_inst_matmul/B_q0 -into $B_group -radix hex
+## add_wave /apatb_matmul_top/AESL_inst_matmul/B_ce0 -into $B_group -color #ffff00 -radix hex
+## add_wave /apatb_matmul_top/AESL_inst_matmul/B_address0 -into $B_group -radix hex
+## set A_group [add_wave_group A(memory) -into $cinputgroup]
+## add_wave /apatb_matmul_top/AESL_inst_matmul/A_q1 -into $A_group -radix hex
+## add_wave /apatb_matmul_top/AESL_inst_matmul/A_ce1 -into $A_group -color #ffff00 -radix hex
+## add_wave /apatb_matmul_top/AESL_inst_matmul/A_address1 -into $A_group -radix hex
+## add_wave /apatb_matmul_top/AESL_inst_matmul/A_q0 -into $A_group -radix hex
+## add_wave /apatb_matmul_top/AESL_inst_matmul/A_ce0 -into $A_group -color #ffff00 -radix hex
+## add_wave /apatb_matmul_top/AESL_inst_matmul/A_address0 -into $A_group -radix hex
+## set blocksiggroup [add_wave_group "Block-level IO Handshake" -into $designtopgroup]
+## add_wave /apatb_matmul_top/AESL_inst_matmul/ap_start -into $blocksiggroup
+## add_wave /apatb_matmul_top/AESL_inst_matmul/ap_done -into $blocksiggroup
+## add_wave /apatb_matmul_top/AESL_inst_matmul/ap_idle -into $blocksiggroup
+## add_wave /apatb_matmul_top/AESL_inst_matmul/ap_ready -into $blocksiggroup
+## set resetgroup [add_wave_group "Reset" -into $designtopgroup]
+## add_wave /apatb_matmul_top/AESL_inst_matmul/ap_rst -into $resetgroup
+## set clockgroup [add_wave_group "Clock" -into $designtopgroup]
+## add_wave /apatb_matmul_top/AESL_inst_matmul/ap_clk -into $clockgroup
+## set testbenchgroup [add_wave_group "Test Bench Signals"]
+## set tbinternalsiggroup [add_wave_group "Internal Signals" -into $testbenchgroup]
+## set tb_simstatus_group [add_wave_group "Simulation Status" -into $tbinternalsiggroup]
+## set tb_portdepth_group [add_wave_group "Port Depth" -into $tbinternalsiggroup]
+## add_wave /apatb_matmul_top/AUTOTB_TRANSACTION_NUM -into $tb_simstatus_group -radix hex
+## add_wave /apatb_matmul_top/ready_cnt -into $tb_simstatus_group -radix hex
+## add_wave /apatb_matmul_top/done_cnt -into $tb_simstatus_group -radix hex
+## add_wave /apatb_matmul_top/LENGTH_A -into $tb_portdepth_group -radix hex
+## add_wave /apatb_matmul_top/LENGTH_B -into $tb_portdepth_group -radix hex
+## add_wave /apatb_matmul_top/LENGTH_C -into $tb_portdepth_group -radix hex
+## set tbcoutputgroup [add_wave_group "C Outputs" -into $testbenchgroup]
+## set tb_C_group [add_wave_group C(memory) -into $tbcoutputgroup]
+## add_wave /apatb_matmul_top/C_d0 -into $tb_C_group -radix hex
+## add_wave /apatb_matmul_top/C_we0 -into $tb_C_group -color #ffff00 -radix hex
+## add_wave /apatb_matmul_top/C_ce0 -into $tb_C_group -color #ffff00 -radix hex
+## add_wave /apatb_matmul_top/C_address0 -into $tb_C_group -radix hex
+## set tbcinputgroup [add_wave_group "C Inputs" -into $testbenchgroup]
+## set tb_B_group [add_wave_group B(memory) -into $tbcinputgroup]
+## add_wave /apatb_matmul_top/B_q0 -into $tb_B_group -radix hex
+## add_wave /apatb_matmul_top/B_ce0 -into $tb_B_group -color #ffff00 -radix hex
+## add_wave /apatb_matmul_top/B_address0 -into $tb_B_group -radix hex
+## set tb_A_group [add_wave_group A(memory) -into $tbcinputgroup]
+## add_wave /apatb_matmul_top/A_q1 -into $tb_A_group -radix hex
+## add_wave /apatb_matmul_top/A_ce1 -into $tb_A_group -color #ffff00 -radix hex
+## add_wave /apatb_matmul_top/A_address1 -into $tb_A_group -radix hex
+## add_wave /apatb_matmul_top/A_q0 -into $tb_A_group -radix hex
+## add_wave /apatb_matmul_top/A_ce0 -into $tb_A_group -color #ffff00 -radix hex
+## add_wave /apatb_matmul_top/A_address0 -into $tb_A_group -radix hex
+## save_wave_config matmul.wcfg
+## run all
+////////////////////////////////////////////////////////////////////////////////////
+// Inter-Transaction Progress: Completed Transaction / Total Transaction
+// Intra-Transaction Progress: Measured Latency / Latency Estimation * 100%
+//
+// RTL Simulation : "Inter-Transaction Progress" ["Intra-Transaction Progress"] @ "Simulation Time"
+////////////////////////////////////////////////////////////////////////////////////
+// RTL Simulation : 0 / 6 [0.00%] @ "125000"
+// RTL Simulation : 1 / 6 [100.00%] @ "33355000"
+// RTL Simulation : 2 / 6 [100.00%] @ "66575000"
+// RTL Simulation : 3 / 6 [100.00%] @ "99795000"
+// RTL Simulation : 4 / 6 [100.00%] @ "133015000"
+// RTL Simulation : 5 / 6 [100.00%] @ "166235000"
+// RTL Simulation : 6 / 6 [100.00%] @ "199455000"
+////////////////////////////////////////////////////////////////////////////////////
+$finish called at time : 199495 ns : File "C:/Users/gwert/ITMO_Labs/soc/lab3/solution1/sim/verilog/matmul.autotb.v" Line 325
+## quit
+INFO: [Common 17-206] Exiting xsim at Thu Nov 26 11:44:42 2026...
+TEST 1 (lab 1 matrices): PASS, C[0][0] = 196, C[9][9] = 306
+TEST 2 (all zeros): PASS, C[0][0] = 0, C[9][9] = 0
+TEST 3 (all 255 (maximum)): PASS, C[0][0] = 650505, C[9][9] = 650505
+TEST 4 (random 1): PASS, C[0][0] = 156292, C[9][9] = 181576
+TEST 5 (random 2): PASS, C[0][0] = 168644, C[9][9] = 103994
+TEST 6 (random 3): PASS, C[0][0] = 96540, C[9][9] = 133767
+RESULT: PASS (0 mismatches)
+INFO: [COSIM-1000] *** C/RTL co-simulation finished: PASS ***

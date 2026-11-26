@@ -1,0 +1,7 @@
+                             latency        interval
+transaction       0:            3321            3322
+transaction       1:            3321            3322
+transaction       2:            3321            3322
+transaction       3:            3321            3322
+transaction       4:            3321            3322
+transaction       5:            3321               x

@@ -1,0 +1,337 @@
+==============================================================
+Vivado(TM) HLS - High-Level Synthesis from C, C++ and SystemC v2019.1 (64-bit)
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+==============================================================
+INFO: [HLS 200-10] Setting target device to 'xc7a100t-csg324-1'
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [SCHED 204-61] Option 'relax_ii_for_timing' is enabled, will increase II to preserve clock frequency constraints.
+INFO: [HLS 200-10] Analyzing design file 'lab3/matmul.c' ... 
+INFO: [HLS 200-111] Finished Linking Time (s): cpu = 00:00:01 ; elapsed = 00:00:05 . Memory (MB): peak = 151.457 ; gain = 55.664
+INFO: [HLS 200-111] Finished Checking Pragmas Time (s): cpu = 00:00:01 ; elapsed = 00:00:05 . Memory (MB): peak = 151.457 ; gain = 55.664
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms Time (s): cpu = 00:00:01 ; elapsed = 00:00:05 . Memory (MB): peak = 151.457 ; gain = 55.664
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability Time (s): cpu = 00:00:01 ; elapsed = 00:00:05 . Memory (MB): peak = 151.457 ; gain = 55.664
+INFO: [XFORM 203-502] Unrolling all sub-loops inside loop 'col' (lab3/matmul.c:11) in function 'matmul' for pipelining.
+INFO: [HLS 200-489] Unrolling loop 'prod' (lab3/matmul.c:15) in function 'matmul' completely with a factor of 10.
+INFO: [XFORM 203-101] Partitioning array 'A' (lab3/matmul.c:3) in dimension 1 completely.
+INFO: [XFORM 203-101] Partitioning array 'A' (lab3/matmul.c:3) in dimension 2 completely.
+INFO: [XFORM 203-11] Balancing expressions in function 'matmul' (lab3/matmul.c:3)...10 expression(s) balanced.
+INFO: [HLS 200-111] Finished Pre-synthesis Time (s): cpu = 00:00:01 ; elapsed = 00:00:06 . Memory (MB): peak = 151.457 ; gain = 55.664
+INFO: [XFORM 203-541] Flattening a loop nest 'row' (lab3/matmul.c:9:31) in function 'matmul'.
+INFO: [HLS 200-111] Finished Architecture Synthesis Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 151.457 ; gain = 55.664
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'matmul' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'matmul' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'row_col'.
+INFO: [SCHED 204-61] Pipelining result : Target II = 1, Final II = 1, Depth = 4.
+WARNING: [SCHED 204-21] Estimated clock period (9.3955ns) exceeds the target (target clock period: 10ns, clock uncertainty: 1.25ns, effective delay budget: 8.75ns).
+WARNING: [SCHED 204-21] The critical path in module 'matmul' consists of the following:
+	'mul' operation of DSP[399] ('mul_ln15_3', lab3/matmul.c:15) [321]  (3.36 ns)
+	'add' operation of DSP[399] ('add_ln15_2', lab3/matmul.c:15) [399]  (3.82 ns)
+	'add' operation ('add_ln15_3', lab3/matmul.c:15) [401]  (2.22 ns)
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111]  Elapsed time: 6.406 seconds; current allocated memory: 93.436 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111]  Elapsed time: 0.11 seconds; current allocated memory: 94.354 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'matmul' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_0_0' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_0_1' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_0_2' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_0_3' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_0_4' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_0_5' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_0_6' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_0_7' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_0_8' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_0_9' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_1_0' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_1_1' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_1_2' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_1_3' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_1_4' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_1_5' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_1_6' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_1_7' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_1_8' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_1_9' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_2_0' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_2_1' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_2_2' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_2_3' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_2_4' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_2_5' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_2_6' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_2_7' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_2_8' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_2_9' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_3_0' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_3_1' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_3_2' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_3_3' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_3_4' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_3_5' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_3_6' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_3_7' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_3_8' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_3_9' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_4_0' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_4_1' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_4_2' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_4_3' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_4_4' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_4_5' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_4_6' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_4_7' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_4_8' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_4_9' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_5_0' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_5_1' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_5_2' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_5_3' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_5_4' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_5_5' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_5_6' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_5_7' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_5_8' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_5_9' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_6_0' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_6_1' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_6_2' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_6_3' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_6_4' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_6_5' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_6_6' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_6_7' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_6_8' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_6_9' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_7_0' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_7_1' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_7_2' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_7_3' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_7_4' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_7_5' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_7_6' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_7_7' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_7_8' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_7_9' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_8_0' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_8_1' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_8_2' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_8_3' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_8_4' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_8_5' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_8_6' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_8_7' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_8_8' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_8_9' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_9_0' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_9_1' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_9_2' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_9_3' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_9_4' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_9_5' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_9_6' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_9_7' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_9_8' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_9_9' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/B' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/C' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'matmul' to 'ap_ctrl_hs'.
+INFO: [SYN 201-210] Renamed object name 'matmul_mux_104_8_1_1' to 'matmul_mux_104_8_bkb' due to the length limit 20
+INFO: [SYN 201-210] Renamed object name 'matmul_mac_muladd_8ns_8ns_8ns_16_1_1' to 'matmul_mac_muladdcud' due to the length limit 20
+INFO: [SYN 201-210] Renamed object name 'matmul_mac_muladd_8ns_8ns_16ns_17_1_1' to 'matmul_mac_muladddEe' due to the length limit 20
+INFO: [SYN 201-210] Renamed object name 'matmul_mac_muladd_8ns_8ns_17ns_18_1_1' to 'matmul_mac_muladdeOg' due to the length limit 20
+INFO: [RTGEN 206-100] Generating core module 'matmul_mac_muladdcud': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'matmul_mac_muladddEe': 4 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'matmul_mac_muladdeOg': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'matmul_mux_104_8_bkb': 20 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'matmul'.
+INFO: [HLS 200-111]  Elapsed time: 1.464 seconds; current allocated memory: 96.306 MB.
+INFO: [HLS 200-111] Finished generating all RTL models Time (s): cpu = 00:00:03 ; elapsed = 00:00:10 . Memory (MB): peak = 161.609 ; gain = 65.816
+INFO: [VHDL 208-304] Generating VHDL RTL for matmul.
+INFO: [VLOG 209-307] Generating Verilog RTL for matmul.
+INFO: [COSIM 212-47] Using XSIM for RTL simulation.
+INFO: [COSIM 212-14] Instrumenting C test bench ...
+INFO: [COSIM 212-302] Starting C TB testing ... 
+INFO: [COSIM 212-333] Generating C post check test bench ...
+INFO: [COSIM 212-12] Generating RTL test bench ...
+INFO: [COSIM 212-1] *** C/RTL co-simulation file generation completed. ***
+INFO: [COSIM 212-323] Starting verilog simulation. 
+INFO: [COSIM 212-15] Starting XSIM ...
+INFO: [COSIM 212-316] Starting C post checking ...
+INFO: [COSIM 212-1000] *** C/RTL co-simulation finished: PASS ***
+INFO: [HLS 200-112] Total elapsed time: 35.611 seconds; peak allocated memory: 96.306 MB.
+INFO: [Common 17-206] Exiting vivado_hls at Thu Nov 26 11:48:31 2026...
+==============================================================
+Vivado(TM) HLS - High-Level Synthesis from C, C++ and SystemC v2019.1 (64-bit)
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+==============================================================
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-10] Setting target device to 'xc7a100t-csg324-1'
+INFO: [SCHED 204-61] Option 'relax_ii_for_timing' is enabled, will increase II to preserve clock frequency constraints.
+INFO: [HLS 200-10] Analyzing design file 'lab3/matmul.c' ... 
+INFO: [HLS 200-111] Finished Linking Time (s): cpu = 00:00:01 ; elapsed = 00:00:05 . Memory (MB): peak = 172.402 ; gain = 80.691
+INFO: [HLS 200-111] Finished Checking Pragmas Time (s): cpu = 00:00:01 ; elapsed = 00:00:05 . Memory (MB): peak = 172.402 ; gain = 80.691
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 172.402 ; gain = 80.691
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 172.402 ; gain = 80.691
+INFO: [XFORM 203-502] Unrolling all sub-loops inside loop 'col' (lab3/matmul.c:11) in function 'matmul' for pipelining.
+INFO: [HLS 200-489] Unrolling loop 'prod' (lab3/matmul.c:15) in function 'matmul' completely with a factor of 10.
+INFO: [XFORM 203-101] Partitioning array 'A' (lab3/matmul.c:3) in dimension 1 completely.
+INFO: [XFORM 203-101] Partitioning array 'A' (lab3/matmul.c:3) in dimension 2 completely.
+INFO: [XFORM 203-11] Balancing expressions in function 'matmul' (lab3/matmul.c:3)...10 expression(s) balanced.
+INFO: [HLS 200-111] Finished Pre-synthesis Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 172.402 ; gain = 80.691
+INFO: [XFORM 203-541] Flattening a loop nest 'row' (lab3/matmul.c:9:31) in function 'matmul'.
+INFO: [HLS 200-111] Finished Architecture Synthesis Time (s): cpu = 00:00:03 ; elapsed = 00:00:07 . Memory (MB): peak = 172.402 ; gain = 80.691
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'matmul' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'matmul' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'row_col'.
+INFO: [SCHED 204-61] Pipelining result : Target II = 1, Final II = 1, Depth = 4.
+WARNING: [SCHED 204-21] Estimated clock period (9.3955ns) exceeds the target (target clock period: 10ns, clock uncertainty: 1.25ns, effective delay budget: 8.75ns).
+WARNING: [SCHED 204-21] The critical path in module 'matmul' consists of the following:
+	'mul' operation of DSP[399] ('mul_ln15_3', lab3/matmul.c:15) [321]  (3.36 ns)
+	'add' operation of DSP[399] ('add_ln15_2', lab3/matmul.c:15) [399]  (3.82 ns)
+	'add' operation ('add_ln15_3', lab3/matmul.c:15) [401]  (2.22 ns)
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111]  Elapsed time: 7.583 seconds; current allocated memory: 93.552 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111]  Elapsed time: 0.193 seconds; current allocated memory: 94.468 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'matmul' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_0_0' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_0_1' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_0_2' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_0_3' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_0_4' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_0_5' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_0_6' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_0_7' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_0_8' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_0_9' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_1_0' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_1_1' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_1_2' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_1_3' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_1_4' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_1_5' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_1_6' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_1_7' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_1_8' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_1_9' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_2_0' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_2_1' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_2_2' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_2_3' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_2_4' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_2_5' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_2_6' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_2_7' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_2_8' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_2_9' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_3_0' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_3_1' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_3_2' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_3_3' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_3_4' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_3_5' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_3_6' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_3_7' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_3_8' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_3_9' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_4_0' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_4_1' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_4_2' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_4_3' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_4_4' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_4_5' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_4_6' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_4_7' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_4_8' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_4_9' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_5_0' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_5_1' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_5_2' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_5_3' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_5_4' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_5_5' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_5_6' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_5_7' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_5_8' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_5_9' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_6_0' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_6_1' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_6_2' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_6_3' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_6_4' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_6_5' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_6_6' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_6_7' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_6_8' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_6_9' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_7_0' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_7_1' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_7_2' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_7_3' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_7_4' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_7_5' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_7_6' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_7_7' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_7_8' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_7_9' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_8_0' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_8_1' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_8_2' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_8_3' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_8_4' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_8_5' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_8_6' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_8_7' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_8_8' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_8_9' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_9_0' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_9_1' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_9_2' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_9_3' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_9_4' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_9_5' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_9_6' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_9_7' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_9_8' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/A_9_9' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/B' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matmul/C' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'matmul' to 'ap_ctrl_hs'.
+INFO: [SYN 201-210] Renamed object name 'matmul_mux_104_8_1_1' to 'matmul_mux_104_8_bkb' due to the length limit 20
+INFO: [SYN 201-210] Renamed object name 'matmul_mac_muladd_8ns_8ns_8ns_16_1_1' to 'matmul_mac_muladdcud' due to the length limit 20
+INFO: [SYN 201-210] Renamed object name 'matmul_mac_muladd_8ns_8ns_16ns_17_1_1' to 'matmul_mac_muladddEe' due to the length limit 20
+INFO: [SYN 201-210] Renamed object name 'matmul_mac_muladd_8ns_8ns_17ns_18_1_1' to 'matmul_mac_muladdeOg' due to the length limit 20
+INFO: [RTGEN 206-100] Generating core module 'matmul_mac_muladdcud': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'matmul_mac_muladddEe': 4 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'matmul_mac_muladdeOg': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'matmul_mux_104_8_bkb': 20 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'matmul'.
+INFO: [HLS 200-111]  Elapsed time: 1.682 seconds; current allocated memory: 96.391 MB.
+INFO: [HLS 200-111] Finished generating all RTL models Time (s): cpu = 00:00:06 ; elapsed = 00:00:13 . Memory (MB): peak = 172.402 ; gain = 80.691
+INFO: [VHDL 208-304] Generating VHDL RTL for matmul.
+INFO: [VLOG 209-307] Generating Verilog RTL for matmul.
+INFO: [HLS 200-112] Total elapsed time: 12.97 seconds; peak allocated memory: 96.391 MB.

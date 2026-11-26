@@ -1,0 +1,7 @@
+                             latency        interval
+transaction       0:             104             105
+transaction       1:             104             105
+transaction       2:             104             105
+transaction       3:             104             105
+transaction       4:             104             105
+transaction       5:             104               x
