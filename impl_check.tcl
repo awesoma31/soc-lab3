@@ -22,8 +22,15 @@ foreach sol $argv {
     read_xdc $xdc
     synth_design -top matmul -part xc7a100tcsg324-1 -mode out_of_context
     opt_design
-    place_design
-    route_design
+    if {[catch {place_design; route_design} err]} {
+        report_utilization -file [file join $out ${sol}_util.rpt]
+        set lut [llength [get_cells -hier -filter {PRIMITIVE_GROUP == LUT}]]
+        set dsp [llength [get_cells -hier -filter {PRIMITIVE_GROUP == MULT}]]
+        puts $sum [format "%s PLACE FAILED (after synthesis LUT=%d DSP=%d)" $sol $lut $dsp]
+        flush $sum
+        close_design
+        continue
+    }
     report_timing_summary -file [file join $out ${sol}_timing.rpt]
     report_utilization    -file [file join $out ${sol}_util.rpt]
     set wns [get_property SLACK [get_timing_paths -max_paths 1 -setup]]
