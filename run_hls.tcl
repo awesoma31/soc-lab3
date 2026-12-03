@@ -1,4 +1,4 @@
-# Lab 3: HLS of C = A*A + B (10 x 10), four solutions.
+# Lab 3: HLS of C = A*A + B (10 x 10), solutions 1-4 (5-9: run_partition.tcl).
 # Run from C:/Users/gwert/ITMO_Labs/soc:
 #   vivado_hls -f lab3/run_hls.tcl
 

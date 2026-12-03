@@ -1,0 +1,185 @@
+INFO: [COSIM-47] Using XSIM for RTL simulation.
+INFO: [COSIM-14] Instrumenting C test bench ...
+   Build using "C:/Xilinx/Vivado/2019.1/msys64/mingw64/bin/g++"
+   Compiling apatb_matmul.cpp
+   Compiling (apcc) matmul_tb.c_pre.c.tb.c
+INFO: [HLS 200-10] Running 'C:/Xilinx/Vivado/2019.1/bin/unwrapped/win64.o/apcc.exe'
+INFO: [HLS 200-10] For user 'gwert' on host 'awesoma-win' (Windows NT_amd64 version 6.2) on Thu Dec 03 02:57:53 +0300 2026
+INFO: [HLS 200-10] In directory 'C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/wrapc'
+clang: warning: argument unused during compilation: '-fno-builtin-isinf'
+clang: warning: argument unused during compilation: '-fno-builtin-isnan'
+INFO: [APCC 202-3] Tmp directory is apcc_db
+INFO: [APCC 202-1] APCC is done.
+   Compiling (apcc) matmul.c_pre.c.tb.c
+INFO: [HLS 200-10] Running 'C:/Xilinx/Vivado/2019.1/bin/unwrapped/win64.o/apcc.exe'
+INFO: [HLS 200-10] For user 'gwert' on host 'awesoma-win' (Windows NT_amd64 version 6.2) on Thu Dec 03 02:57:57 +0300 2026
+INFO: [HLS 200-10] In directory 'C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/wrapc'
+clang: warning: argument unused during compilation: '-fno-builtin-isinf'
+clang: warning: argument unused during compilation: '-fno-builtin-isnan'
+INFO: [APCC 202-3] Tmp directory is apcc_db
+INFO: [APCC 202-1] APCC is done.
+   Generating cosim.tv.exe
+INFO: [COSIM-302] Starting C TB testing ... 
+INFO: [COSIM-333] Generating C post check test bench ...
+INFO: [COSIM-12] Generating RTL test bench ...
+INFO: [COSIM-1] *** C/RTL co-simulation file generation completed. ***
+INFO: [COSIM-323] Starting verilog simulation. 
+INFO: [COSIM-15] Starting XSIM ...
+INFO: [COSIM-316] Starting C post checking ...
+TEST 1 (lab 1 matrices): PASS, C[0][0] = 196, C[9][9] = 306
+TEST 2 (all zeros): PASS, C[0][0] = 0, C[9][9] = 0
+TEST 3 (all 255 (maximum)): PASS, C[0][0] = 650505, C[9][9] = 650505
+TEST 4 (random 1): PASS, C[0][0] = 156292, C[9][9] = 181576
+TEST 5 (random 2): PASS, C[0][0] = 168644, C[9][9] = 103994
+TEST 6 (random 3): PASS, C[0][0] = 96540, C[9][9] = 133767
+RESULT: PASS (0 mismatches)
+
+C:\Users\gwert\ITMO_Labs\soc\lab3\solution7\sim\verilog>set PATH= 
+
+C:\Users\gwert\ITMO_Labs\soc\lab3\solution7\sim\verilog>call C:/Xilinx/Vivado/2019.1/bin/xelab xil_defaultlib.apatb_matmul_top glbl -prj matmul.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm --initfile "C:/Xilinx/Vivado/2019.1/data/xsim/ip/xsim_ip.ini" --lib "ieee_proposed=./ieee_proposed" -s matmul  
+INFO: [XSIM 43-3496] Using init file passed via -initfile option "C:/Xilinx/Vivado/2019.1/data/xsim/ip/xsim_ip.ini".
+Vivado Simulator 2019.1
+Copyright 1986-1999, 2001-2019 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2019.1/bin/unwrapped/win64.o/xelab.exe xil_defaultlib.apatb_matmul_top glbl -prj matmul.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm --initfile C:/Xilinx/Vivado/2019.1/data/xsim/ip/xsim_ip.ini --lib ieee_proposed=./ieee_proposed -s matmul 
+Multi-threading is on. Using 14 slave threads.
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/glbl.v" into library work
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_A_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_A_0
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_A_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_A_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_A_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_A_2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_A_3.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_A_3
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_A_4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_A_4
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_A_5.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_A_5
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_A_6.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_A_6
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_A_7.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_A_7
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_A_8.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_A_8
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_A_9.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_A_9
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_B_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_B_0
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_B_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_B_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_B_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_B_2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_B_3.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_B_3
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_B_4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_B_4
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_B_5.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_B_5
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_B_6.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_B_6
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_B_7.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_B_7
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_B_8.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_B_8
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_B_9.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_B_9
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/AESL_automem_C.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_automem_C
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/matmul.autotb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module apatb_matmul_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/matmul.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module matmul
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/matmul_mac_muladdcud.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module matmul_mac_muladdcud_DSP48_0
+INFO: [VRFC 10-311] analyzing module matmul_mac_muladdcud
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/matmul_mac_muladddEe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module matmul_mac_muladddEe_DSP48_1
+INFO: [VRFC 10-311] analyzing module matmul_mac_muladddEe
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/matmul_mac_muladdeOg.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module matmul_mac_muladdeOg_DSP48_2
+INFO: [VRFC 10-311] analyzing module matmul_mac_muladdeOg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/matmul_mux_104_8_bkb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module matmul_mux_104_8_bkb
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.matmul_mux_104_8_bkb(ID=1,din0_W...
+Compiling module xil_defaultlib.matmul_mac_muladdcud_DSP48_0
+Compiling module xil_defaultlib.matmul_mac_muladdcud(ID=1,NUM_ST...
+Compiling module xil_defaultlib.matmul_mac_muladddEe_DSP48_1
+Compiling module xil_defaultlib.matmul_mac_muladddEe(ID=1,NUM_ST...
+Compiling module xil_defaultlib.matmul_mac_muladdeOg_DSP48_2
+Compiling module xil_defaultlib.matmul_mac_muladdeOg(ID=1,NUM_ST...
+Compiling module xil_defaultlib.matmul
+Compiling module xil_defaultlib.AESL_automem_A_0
+Compiling module xil_defaultlib.AESL_automem_A_1
+Compiling module xil_defaultlib.AESL_automem_A_2
+Compiling module xil_defaultlib.AESL_automem_A_3
+Compiling module xil_defaultlib.AESL_automem_A_4
+Compiling module xil_defaultlib.AESL_automem_A_5
+Compiling module xil_defaultlib.AESL_automem_A_6
+Compiling module xil_defaultlib.AESL_automem_A_7
+Compiling module xil_defaultlib.AESL_automem_A_8
+Compiling module xil_defaultlib.AESL_automem_A_9
+Compiling module xil_defaultlib.AESL_automem_B_0
+Compiling module xil_defaultlib.AESL_automem_B_1
+Compiling module xil_defaultlib.AESL_automem_B_2
+Compiling module xil_defaultlib.AESL_automem_B_3
+Compiling module xil_defaultlib.AESL_automem_B_4
+Compiling module xil_defaultlib.AESL_automem_B_5
+Compiling module xil_defaultlib.AESL_automem_B_6
+Compiling module xil_defaultlib.AESL_automem_B_7
+Compiling module xil_defaultlib.AESL_automem_B_8
+Compiling module xil_defaultlib.AESL_automem_B_9
+Compiling module xil_defaultlib.AESL_automem_C
+Compiling module xil_defaultlib.apatb_matmul_top
+Compiling module work.glbl
+Built simulation snapshot matmul
+
+****** Webtalk v2019.1 (64-bit)
+  **** SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+  **** IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+source C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/xsim.dir/matmul/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Thu Dec  3 02:58:04 2026...
+
+****** xsim v2019.1 (64-bit)
+  **** SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+  **** IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/matmul/xsim_script.tcl
+# xsim {matmul} -autoloadwcfg -tclbatch {matmul.tcl}
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+source matmul.tcl
+## run all
+////////////////////////////////////////////////////////////////////////////////////
+// Inter-Transaction Progress: Completed Transaction / Total Transaction
+// Intra-Transaction Progress: Measured Latency / Latency Estimation * 100%
+//
+// RTL Simulation : "Inter-Transaction Progress" ["Intra-Transaction Progress"] @ "Simulation Time"
+////////////////////////////////////////////////////////////////////////////////////
+// RTL Simulation : 0 / 6 [0.00%] @ "125000"
+// RTL Simulation : 1 / 6 [100.00%] @ "6185000"
+// RTL Simulation : 2 / 6 [100.00%] @ "12235000"
+// RTL Simulation : 3 / 6 [100.00%] @ "18285000"
+// RTL Simulation : 4 / 6 [100.00%] @ "24335000"
+// RTL Simulation : 5 / 6 [100.00%] @ "30385000"
+// RTL Simulation : 6 / 6 [100.00%] @ "36435000"
+////////////////////////////////////////////////////////////////////////////////////
+$finish called at time : 36475 ns : File "C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/sim/verilog/matmul.autotb.v" Line 1324
+## quit
+INFO: [Common 17-206] Exiting xsim at Thu Dec  3 02:58:08 2026...
+TEST 1 (lab 1 matrices): PASS, C[0][0] = 196, C[9][9] = 306
+TEST 2 (all zeros): PASS, C[0][0] = 0, C[9][9] = 0
+TEST 3 (all 255 (maximum)): PASS, C[0][0] = 650505, C[9][9] = 650505
+TEST 4 (random 1): PASS, C[0][0] = 156292, C[9][9] = 181576
+TEST 5 (random 2): PASS, C[0][0] = 168644, C[9][9] = 103994
+TEST 6 (random 3): PASS, C[0][0] = 96540, C[9][9] = 133767
+RESULT: PASS (0 mismatches)
+INFO: [COSIM-1000] *** C/RTL co-simulation finished: PASS ***

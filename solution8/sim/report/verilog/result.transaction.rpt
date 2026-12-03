@@ -1,0 +1,7 @@
+                             latency        interval
+transaction       0:             604             605
+transaction       1:             604             605
+transaction       2:             604             605
+transaction       3:             604             605
+transaction       4:             604             605
+transaction       5:             604               x

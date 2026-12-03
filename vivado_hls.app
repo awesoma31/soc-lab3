@@ -1,4 +1,4 @@
-<project xmlns="com.autoesl.autopilot.project" name="lab3" top="matmul">
+<project xmlns="com.autoesl.autopilot.project" name="lab3" top="matmul" projectType="C/C++">
     <includePaths/>
     <libraryPaths/>
     <libraryFlag/>
@@ -10,10 +10,15 @@
         <file name="lab3/matmul.c" sc="0" tb="false" cflags="" csimflags="" blackbox="false"/>
     </files>
     <solutions xmlns="">
-        <solution name="solution1" status="active"/>
-        <solution name="solution2" status="inactive"/>
+        <solution name="solution1" status="inactive"/>
+        <solution name="solution2" status="active"/>
         <solution name="solution3" status="inactive"/>
         <solution name="solution4" status="inactive"/>
+        <solution name="solution5" status=""/>
+        <solution name="solution6" status=""/>
+        <solution name="solution7" status=""/>
+        <solution name="solution8" status=""/>
+        <solution name="solution9" status=""/>
     </solutions>
 </project>
 
