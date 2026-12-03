@@ -4,7 +4,7 @@ INFO: [COSIM-14] Instrumenting C test bench ...
    Compiling apatb_matmul.cpp
    Compiling (apcc) matmul_tb.c_pre.c.tb.c
 INFO: [HLS 200-10] Running 'C:/Xilinx/Vivado/2019.1/bin/unwrapped/win64.o/apcc.exe'
-INFO: [HLS 200-10] For user 'gwert' on host 'awesoma-win' (Windows NT_amd64 version 6.2) on Thu Nov 26 11:44:23 +0300 2026
+INFO: [HLS 200-10] For user 'gwert' on host 'awesoma-win' (Windows NT_amd64 version 6.2) on Thu Dec 03 11:52:33 +0300 2026
 INFO: [HLS 200-10] In directory 'C:/Users/gwert/ITMO_Labs/soc/lab3/solution1/sim/wrapc'
 clang: warning: argument unused during compilation: '-fno-builtin-isinf'
 clang: warning: argument unused during compilation: '-fno-builtin-isnan'
@@ -12,7 +12,7 @@ INFO: [APCC 202-3] Tmp directory is apcc_db
 INFO: [APCC 202-1] APCC is done.
    Compiling (apcc) matmul.c_pre.c.tb.c
 INFO: [HLS 200-10] Running 'C:/Xilinx/Vivado/2019.1/bin/unwrapped/win64.o/apcc.exe'
-INFO: [HLS 200-10] For user 'gwert' on host 'awesoma-win' (Windows NT_amd64 version 6.2) on Thu Nov 26 11:44:27 +0300 2026
+INFO: [HLS 200-10] For user 'gwert' on host 'awesoma-win' (Windows NT_amd64 version 6.2) on Thu Dec 03 11:52:36 +0300 2026
 INFO: [HLS 200-10] In directory 'C:/Users/gwert/ITMO_Labs/soc/lab3/solution1/sim/wrapc'
 clang: warning: argument unused during compilation: '-fno-builtin-isinf'
 clang: warning: argument unused during compilation: '-fno-builtin-isnan'
@@ -78,7 +78,7 @@ Built simulation snapshot matmul
     ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
 
 source C:/Users/gwert/ITMO_Labs/soc/lab3/solution1/sim/verilog/xsim.dir/matmul/webtalk/xsim_webtalk.tcl -notrace
-INFO: [Common 17-206] Exiting Webtalk at Thu Nov 26 11:44:36 2026...
+INFO: [Common 17-206] Exiting Webtalk at Thu Dec  3 11:52:43 2026...
 
 ****** xsim v2019.1 (64-bit)
   **** SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
@@ -166,7 +166,7 @@ WARNING: [Simtcl 6-197] One or more HDL objects could not be logged because of o
 ////////////////////////////////////////////////////////////////////////////////////
 $finish called at time : 199495 ns : File "C:/Users/gwert/ITMO_Labs/soc/lab3/solution1/sim/verilog/matmul.autotb.v" Line 325
 ## quit
-INFO: [Common 17-206] Exiting xsim at Thu Nov 26 11:44:42 2026...
+INFO: [Common 17-206] Exiting xsim at Thu Dec  3 11:52:47 2026...
 TEST 1 (lab 1 matrices): PASS, C[0][0] = 196, C[9][9] = 306
 TEST 2 (all zeros): PASS, C[0][0] = 0, C[9][9] = 0
 TEST 3 (all 255 (maximum)): PASS, C[0][0] = 650505, C[9][9] = 650505

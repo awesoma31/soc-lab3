@@ -57,6 +57,31 @@
 			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution4/.tcls</location>
 		</link>
 		<link>
+			<name>solution5/constraints</name>
+			<type>2</type>
+			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution5/.tcls</location>
+		</link>
+		<link>
+			<name>solution6/constraints</name>
+			<type>2</type>
+			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution6/.tcls</location>
+		</link>
+		<link>
+			<name>solution7/constraints</name>
+			<type>2</type>
+			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/.tcls</location>
+		</link>
+		<link>
+			<name>solution8/constraints</name>
+			<type>2</type>
+			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution8/.tcls</location>
+		</link>
+		<link>
+			<name>solution9/constraints</name>
+			<type>2</type>
+			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution9/.tcls</location>
+		</link>
+		<link>
 			<name>source/matmul.c</name>
 			<type>1</type>
 			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/matmul.c</location>
@@ -125,6 +150,81 @@
 			<name>solution4/constraints/script.tcl</name>
 			<type>1</type>
 			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution4/script.tcl</location>
+		</link>
+		<link>
+			<name>solution5/constraints/.xml.directive</name>
+			<type>1</type>
+			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution5/solution5.directive</location>
+		</link>
+		<link>
+			<name>solution5/constraints/directives.tcl</name>
+			<type>1</type>
+			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution5/directives.tcl</location>
+		</link>
+		<link>
+			<name>solution5/constraints/script.tcl</name>
+			<type>1</type>
+			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution5/script.tcl</location>
+		</link>
+		<link>
+			<name>solution6/constraints/.xml.directive</name>
+			<type>1</type>
+			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution6/solution6.directive</location>
+		</link>
+		<link>
+			<name>solution6/constraints/directives.tcl</name>
+			<type>1</type>
+			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution6/directives.tcl</location>
+		</link>
+		<link>
+			<name>solution6/constraints/script.tcl</name>
+			<type>1</type>
+			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution6/script.tcl</location>
+		</link>
+		<link>
+			<name>solution7/constraints/.xml.directive</name>
+			<type>1</type>
+			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/solution7.directive</location>
+		</link>
+		<link>
+			<name>solution7/constraints/directives.tcl</name>
+			<type>1</type>
+			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/directives.tcl</location>
+		</link>
+		<link>
+			<name>solution7/constraints/script.tcl</name>
+			<type>1</type>
+			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution7/script.tcl</location>
+		</link>
+		<link>
+			<name>solution8/constraints/.xml.directive</name>
+			<type>1</type>
+			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution8/solution8.directive</location>
+		</link>
+		<link>
+			<name>solution8/constraints/directives.tcl</name>
+			<type>1</type>
+			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution8/directives.tcl</location>
+		</link>
+		<link>
+			<name>solution8/constraints/script.tcl</name>
+			<type>1</type>
+			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution8/script.tcl</location>
+		</link>
+		<link>
+			<name>solution9/constraints/.xml.directive</name>
+			<type>1</type>
+			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution9/solution9.directive</location>
+		</link>
+		<link>
+			<name>solution9/constraints/directives.tcl</name>
+			<type>1</type>
+			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution9/directives.tcl</location>
+		</link>
+		<link>
+			<name>solution9/constraints/script.tcl</name>
+			<type>1</type>
+			<location>C:/Users/gwert/ITMO_Labs/soc/lab3/solution9/script.tcl</location>
 		</link>
 	</linkedResources>
 </projectDescription>
